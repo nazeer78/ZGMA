@@ -1,0 +1,1504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zubeen Garg Memorial Academy - A Premium Institution from Nursery to Class XII, English & Assamese Medium School affiliated to ASSEB & CBSE">
+    <meta name="keywords" content="school, education, Assam, CBSE, ASSEB, admission, Chirang">
+    <title>Zubeen Garg Memorial Academy - Excellence in Education</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --blue-50: #eff6ff;
+            --blue-100: #dbeafe;
+            --blue-500: #3b82f6;
+            --blue-600: #2563eb;
+            --blue-700: #1d4ed8;
+            --blue-900: #1e3a8a;
+            --indigo-50: #eef2ff;
+            --indigo-500: #6366f1;
+            --indigo-600: #4f46e5;
+            --indigo-700: #4338ca;
+            --purple-50: #faf5ff;
+            --purple-500: #a855f7;
+            --purple-600: #9333ea;
+            --green-50: #f0fdf4;
+            --green-500: #22c55e;
+            --green-600: #16a34a;
+            --orange-50: #fff7ed;
+            --orange-500: #f97316;
+            --orange-600: #ea580c;
+            --pink-50: #fdf2f8;
+            --pink-500: #ec4899;
+            --red-500: #ef4444;
+            --teal-500: #14b8a6;
+            --yellow-50: #fefce8;
+            --gray-50: #f9fafb;
+            --gray-100: #f3f4f6;
+            --gray-200: #e5e7eb;
+            --gray-300: #d1d5db;
+            --gray-600: #4b5563;
+            --gray-700: #374151;
+            --gray-900: #111827;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: var(--gray-900);
+            background: white;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+            padding: 0 1.5rem;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-logo-icon {
+            background: linear-gradient(135deg, var(--blue-600), var(--indigo-700));
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            color: white;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-logo-text h1 {
+            font-size: 1.125rem;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .nav-logo-text p {
+            font-size: 0.75rem;
+            color: var(--gray-600);
+        }
+
+        .nav-links {
+            display: none;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .nav-link {
+            padding: 0.5rem 0.75rem;
+            color: var(--gray-700);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.875rem;
+            border-radius: 0.5rem;
+            transition: all 0.2s;
+        }
+
+        .nav-link:hover {
+            color: var(--blue-600);
+            background: var(--blue-50);
+        }
+
+        .nav-cta {
+            padding: 0.5rem 1.25rem;
+            background: linear-gradient(to right, var(--orange-500), var(--orange-600));
+            color: white;
+            border-radius: 9999px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.2s;
+            margin-left: 1rem;
+        }
+
+        .nav-cta:hover {
+            box-shadow: 0 10px 25px rgba(249, 115, 22, 0.3);
+            transform: scale(1.05);
+        }
+
+        .mobile-menu-btn {
+            display: block;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+        }
+
+        .mobile-menu-btn:hover {
+            background: var(--gray-100);
+        }
+
+        .mobile-menu {
+            display: none;
+            background: white;
+            border-top: 1px solid var(--gray-200);
+            padding: 1rem;
+        }
+
+        .mobile-menu.active {
+            display: block;
+        }
+
+        .mobile-menu a {
+            display: block;
+            padding: 0.75rem 1rem;
+            color: var(--gray-700);
+            text-decoration: none;
+            border-radius: 0.5rem;
+            margin-bottom: 0.5rem;
+            transition: all 0.2s;
+        }
+
+        .mobile-menu a:hover {
+            background: var(--blue-50);
+            color: var(--blue-600);
+        }
+
+        .mobile-menu .nav-cta {
+            display: block;
+            text-align: center;
+            margin: 0;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--blue-50) 0%, var(--indigo-50) 50%, #fae8ff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                linear-gradient(to right, rgba(59, 130, 246, 0.1) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(59, 130, 246, 0.1) 1px, transparent 1px);
+            background-size: 40px 40px;
+            opacity: 0.5;
+        }
+
+        .blob {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            filter: blur(60px);
+            opacity: 0.2;
+            animation: blob 7s infinite;
+        }
+
+        .blob-1 {
+            top: 80px;
+            left: 40px;
+            background: var(--blue-300);
+            animation-delay: 0s;
+        }
+
+        .blob-2 {
+            top: 160px;
+            right: 40px;
+            background: var(--purple-300);
+            animation-delay: 2s;
+        }
+
+        .blob-3 {
+            bottom: 80px;
+            left: 50%;
+            background: var(--pink-300);
+            animation-delay: 4s;
+        }
+
+        @keyframes blob {
+            0%, 100% { transform: translate(0px, 0px) scale(1); }
+            33% { transform: translate(30px, -50px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 10;
+            padding: 3rem 0;
+        }
+
+        .admission-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: linear-gradient(to right, var(--orange-500), var(--red-500));
+            color: white;
+            border-radius: 9999px;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 10px 25px rgba(239, 68, 68, 0.2);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .hero-gradient-text {
+            background: linear-gradient(to right, var(--blue-600), var(--indigo-600));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: var(--gray-600);
+            margin-bottom: 1rem;
+        }
+
+        .hero-affiliation {
+            margin-bottom: 2rem;
+        }
+
+        .hero-affiliation p {
+            color: var(--gray-700);
+        }
+
+        .hero-cta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            font-weight: 600;
+            border-radius: 9999px;
+            text-decoration: none;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: linear-gradient(to right, var(--blue-600), var(--indigo-600));
+            color: white;
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
+        }
+
+        .btn-primary:hover {
+            box-shadow: 0 15px 35px rgba(37, 99, 235, 0.3);
+            transform: scale(1.05);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--blue-600);
+            border: 2px solid var(--blue-600);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-secondary:hover {
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            transform: scale(1.05);
+        }
+
+        .hero-image {
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 4rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .section-header .accent {
+            color: var(--blue-600);
+        }
+
+        .divider {
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, var(--blue-600), var(--indigo-600));
+            margin: 0 auto 1rem;
+            border-radius: 9999px;
+        }
+
+        .section-header p {
+            font-size: 1.125rem;
+            color: var(--gray-600);
+            max-width: 42rem;
+            margin: 0 auto;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-content p {
+            font-size: 1.125rem;
+            color: var(--gray-700);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .highlight-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            padding: 1rem;
+            background: linear-gradient(135deg, var(--blue-50), var(--indigo-50));
+            border-radius: 1rem;
+        }
+
+        .highlight-icon {
+            background: var(--blue-600);
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        /* Features Section */
+        .features {
+            background: linear-gradient(135deg, var(--gray-50), var(--blue-50));
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .feature-icon {
+            display: inline-flex;
+            padding: 1rem;
+            border-radius: 1rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: var(--gray-900);
+        }
+
+        .feature-card p {
+            color: var(--gray-600);
+            line-height: 1.6;
+        }
+
+        /* Classes Section */
+        .classes-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .class-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            border-top: 4px solid var(--blue-600);
+            transition: all 0.3s;
+        }
+
+        .class-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .class-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .class-subtitle {
+            font-size: 0.875rem;
+            color: var(--gray-600);
+            margin-bottom: 1rem;
+        }
+
+        .grades-list {
+            list-style: none;
+            margin-bottom: 1rem;
+        }
+
+        .grades-list li {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--gray-700);
+            font-size: 0.875rem;
+        }
+
+        .grades-list li::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: var(--blue-600);
+            border-radius: 50%;
+        }
+
+        /* Scholarship Section */
+        .scholarship {
+            background: linear-gradient(135deg, var(--blue-50), var(--purple-50), var(--pink-50));
+        }
+
+        .scholarship-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .scholarship-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+        }
+
+        .scholarship-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background: linear-gradient(135deg, var(--gray-50), var(--blue-50));
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            position: relative;
+            transition: all 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        .contact-form {
+            background: linear-gradient(135deg, var(--blue-50), var(--indigo-50));
+            padding: 2rem;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: var(--gray-700);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--gray-300);
+            border-radius: 0.75rem;
+            font-family: inherit;
+            transition: all 0.2s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--blue-500);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .contact-info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-info-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-info-card h4 {
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-info-card p {
+            font-size: 0.875rem;
+            color: var(--gray-600);
+        }
+
+        .map-container {
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            height: 300px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--gray-900), var(--blue-900), #312e81);
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            font-size: 1.125rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+
+        .footer-section a:hover {
+            color: white;
+            padding-left: 0.25rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .social-link {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            display: inline-flex;
+            transition: all 0.2s;
+        }
+
+        .social-link:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.875rem;
+        }
+
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: linear-gradient(to right, var(--blue-600), var(--indigo-600));
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+            cursor: pointer;
+            transition: all 0.3s;
+            z-index: 999;
+            border: none;
+        }
+
+        .scroll-top.show {
+            display: flex;
+        }
+
+        .scroll-top:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 35px rgba(37, 99, 235, 0.4);
+        }
+
+        /* Responsive Design */
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: none;
+            }
+
+            .hero-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .about-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .classes-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .scholarship-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .hero h1 {
+                font-size: 3.75rem;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .classes-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .scholarship-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, var(--blue-600), var(--indigo-600));
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, var(--blue-700), var(--indigo-700));
+        }
+
+        /* Icons using SVG */
+        .icon {
+            width: 24px;
+            height: 24px;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            fill: none;
+        }
+
+        .icon-fill {
+            fill: currentColor;
+            stroke: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-logo">
+                    <div class="nav-logo-icon">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                    </div>
+                    <div class="nav-logo-text">
+                        <h1>ZGMA</h1>
+                        <p>Excellence in Education</p>
+                    </div>
+                </div>
+
+                <div class="nav-links">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#features" class="nav-link">Features</a>
+                    <a href="#classes" class="nav-link">Classes</a>
+                    <a href="#scholarship" class="nav-link">Scholarship</a>
+                  
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <a href="#contact" class="nav-cta">Apply Now</a>
+                </div>
+
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <svg class="icon" id="menuIcon" viewBox="0 0 24 24">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home" onclick="toggleMobileMenu()">Home</a>
+            <a href="#about" onclick="toggleMobileMenu()">About</a>
+            <a href="#features" onclick="toggleMobileMenu()">Features</a>
+            <a href="#classes" onclick="toggleMobileMenu()">Classes</a>
+            <a href="#scholarship" onclick="toggleMobileMenu()">Scholarship</a>
+           
+            <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+            <a href="#contact" class="nav-cta" onclick="toggleMobileMenu()">Apply Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div>
+                    <div class="admission-badge">
+                        <svg class="icon" style="width: 16px; height: 16px;" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"></path>
+                        </svg>
+                        <span>Admission Open 2026</span>
+                    </div>
+
+                    <h1>
+                        Zubeen Garg<br>
+                        <span class="hero-gradient-text">Memorial Academy</span>
+                    </h1>
+
+                    <p class="hero-subtitle">A Premium Institution from Nursery to Class XII</p>
+
+                    <div class="hero-affiliation">
+                        <p><strong>English & Assamese Medium School</strong></p>
+                        <p style="font-size: 0.875rem; color: var(--gray-600);">Affiliated to ASSEB & CBSE</p>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">
+                            Apply Now
+                            <svg class="icon" style="width: 20px; height: 20px;" viewBox="0 0 24 24">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1599666882726-fe28581e3147?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBzY2hvb2wlMjBidWlsZGluZyUyMGV4dGVyaW9yfGVufDF8fHx8MTc2ODU2MDk5MHww&ixlib=rb-4.1.0&q=80&w=1080" alt="School Building">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Our <span class="accent">School</span></h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-content">
+                    <p><strong style="color: var(--blue-600);">Zubeen Garg Memorial Academy</strong> is a premier educational institution dedicated to nurturing young minds from Nursery to Class XII. We provide a comprehensive learning environment that combines academic excellence with character development.</p>
+                    
+                    <p>Our school offers both <strong>English and Assamese medium</strong> education, affiliated with <strong>ASSEB and CBSE boards</strong>, ensuring students receive quality education tailored to their needs.</p>
+                    
+                    <p>With state-of-the-art infrastructure, highly qualified teachers, and a student-centric approach, we prepare our students not just for exams, but for life itself.</p>
+
+                    <div class="highlights-grid">
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg class="icon" style="width: 20px; height: 20px;" viewBox="0 0 24 24">
+                                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p style="font-weight: 600; margin: 0;">Dual Medium</p>
+                                <p style="font-size: 0.875rem; color: var(--gray-600); margin: 0;">English & Assamese</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg class="icon" style="width: 20px; height: 20px;" viewBox="0 0 24 24">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p style="font-weight: 600; margin: 0;">Nursery to XII</p>
+                                <p style="font-size: 0.875rem; color: var(--gray-600); margin: 0;">Complete Education</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg class="icon" style="width: 20px; height: 20px;" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="8" r="7"></circle>
+                                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <p style="font-weight: 600; margin: 0;">Dual Board</p>
+                                <p style="font-size: 0.875rem; color: var(--gray-600); margin: 0;">ASSEB & CBSE</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg class="icon" style="width: 20px; height: 20px;" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p style="font-weight: 600; margin: 0;">Holistic Growth</p>
+                                <p style="font-size: 0.875rem; color: var(--gray-600); margin: 0;">Mind, Body & Spirit</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                   
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Special <span class="accent">Features</span></h2>
+                <div class="divider"></div>
+                <p>Discover what makes Zubeen Garg Memorial Academy the perfect choice for your child's education</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, var(--blue-500), var(--blue-600));">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                    </div>
+                    <h3>Highly Qualified & Experienced Teachers</h3>
+                    <p>Our dedicated faculty brings years of expertise and passion for teaching.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, var(--purple-500), var(--purple-600));">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="14" width="7" height="7"></rect>
+                            <rect x="3" y="14" width="7" height="7"></rect>
+                        </svg>
+                    </div>
+                    <h3>Well-Developed Infrastructure</h3>
+                    <p>Modern facilities equipped with the latest educational technology.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, var(--green-500), var(--green-600));">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path>
+                        </svg>
+                    </div>
+                    <h3>Spacious & Well-Ventilated Classrooms</h3>
+                    <p>Comfortable learning spaces designed for optimal student engagement.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, var(--orange-500), var(--orange-600));">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                    </div>
+                    <h3>Latest Curriculum & Updated Syllabus</h3>
+                    <p>Contemporary education aligned with ASSEB and CBSE standards.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, var(--teal-500), #0d9488);">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M12 2v20M2 12h20"></path>
+                            <path d="m6 18 6-6 6 6M6 6l6 6 6-6"></path>
+                        </svg>
+                    </div>
+                    <h3>Large Playground with Safe Environment</h3>
+                    <p>Extensive outdoor facilities for sports and physical activities.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, var(--pink-500), #db2777);">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Hostel Facility Available</h3>
+                    <p>Safe and comfortable accommodation with homely atmosphere.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section id="classes">
+        <div class="container">
+            <div class="section-header">
+                <h2>Classes <span class="accent">Offered</span></h2>
+                <div class="divider"></div>
+                <p>Comprehensive education from Pre-Primary to Higher Secondary</p>
+            </div>
+
+            <div class="classes-grid">
+                <div class="class-card" style="border-top-color: #ec4899;">
+                    <h3>Pre-Primary</h3>
+                    <p class="class-subtitle">Foundation Years</p>
+                    <ul class="grades-list">
+                        <li>Nursery</li>
+                        <li>LKG</li>
+                        <li>UKG</li>
+                    </ul>
+                </div>
+
+                <div class="class-card" style="border-top-color: var(--blue-600);">
+                    <h3>Primary</h3>
+                    <p class="class-subtitle">Building Blocks</p>
+                    <ul class="grades-list">
+                        <li>Class I to VIII</li>
+                    </ul>
+                </div>
+
+                <div class="class-card" style="border-top-color: var(--green-600);">
+                    <h3>High School</h3>
+                    <p class="class-subtitle">Both Mediums</p>
+                    <ul class="grades-list">
+                        <li>Class IX</li>
+                        <li>Class X</li>
+                    </ul>
+                    <div style="margin-top: 1rem; padding: 0.75rem; background: rgba(255,255,255,0.6); border-radius: 0.5rem; border: 1px solid var(--gray-200);">
+                        <p style="font-size: 0.875rem; font-weight: 500; margin: 0;">English & Assamese Medium</p>
+                    </div>
+                </div>
+
+                <div class="class-card" style="border-top-color: var(--purple-600);">
+                    <h3>Higher Secondary</h3>
+                    <p class="class-subtitle">Career Path</p>
+                    <ul class="grades-list">
+                        <li>Class XI (Science)</li>
+                        <li>Class XI (Arts)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="margin-top: 3rem; background: linear-gradient(to right, var(--blue-600), var(--indigo-600)); padding: 2rem; border-radius: 1rem; text-align: center; color: white; box-shadow: 0 20px 40px rgba(37, 99, 235, 0.2);">
+                <h3 style="font-size: 1.5rem; margin-bottom: 0.75rem;">Ready to Join Our School?</h3>
+                <p style="color: #dbeafe; margin-bottom: 1.5rem; max-width: 42rem; margin-left: auto; margin-right: auto;">We welcome students from all backgrounds and provide quality education in both English and Assamese mediums.</p>
+                <a href="#contact" class="btn" style="background: white; color: var(--blue-600);">Enroll Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scholarship Section -->
+    <section id="scholarship" class="scholarship">
+        <div class="container">
+            <div class="section-header">
+                <h2>Scholarship <span class="accent">Programs</span></h2>
+                <div class="divider"></div>
+                <p>We believe every child deserves quality education. Our scholarship programs support students from all backgrounds.</p>
+            </div>
+
+            <div class="scholarship-grid">
+                <div class="scholarship-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #eab308, var(--orange-500));">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <circle cx="12" cy="8" r="7"></circle>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Meritorious Students</h3>
+                    <p>Recognition and financial support for academically excellent students.</p>
+                </div>
+
+                <div class="scholarship-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, var(--red-500), var(--pink-500));">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </div>
+                    <h3>Orphan Students</h3>
+                    <p>Complete educational support for students without parental care.</p>
+                </div>
+
+                <div class="scholarship-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, var(--blue-500), var(--indigo-500));">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                            <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                            <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                        </svg>
+                    </div>
+                    <h3>Differently Abled Students</h3>
+                    <p>Inclusive education with special support and facilities.</p>
+                </div>
+
+                <div class="scholarship-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, var(--green-500), var(--teal-500));">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </div>
+                    <h3>Extremely Poor Families</h3>
+                    <p>Financial assistance to ensure education for all deserving students.</p>
+                </div>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 1.5rem; box-shadow: 0 20px 40px rgba(0,0,0,0.1); margin-top: 3rem;">
+                <div style="display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center;">
+                    <div>
+                        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem;">Apply for Scholarship Today</h3>
+                        <p style="color: var(--gray-600); margin-bottom: 1.5rem;">Don't let financial constraints hold back your child's dreams. Our scholarship programs are designed to help deserving students access quality education.</p>
+                        <a href="#contact" class="btn btn-primary">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in <span class="accent">Touch</span></h2>
+                <div class="divider"></div>
+                <p>Have questions? We're here to help. Reach out to us and we'll respond as soon as possible.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div>
+                    
+
+                         
+                         
+                        </form>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="contact-info-grid">
+                        <div class="contact-info-card">
+                            <div class="feature-icon" style="background: linear-gradient(135deg, var(--blue-500), var(--blue-600)); margin-bottom: 0.75rem;">
+                                <svg class="icon" style="width: 20px; height: 20px;" viewBox="0 0 24 24">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <h4>Phone</h4>
+                            <p>+91 70028 85648</p>
+                            <p>+91 69014 44080</p>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="feature-icon" style="background: linear-gradient(135deg, var(--purple-500), var(--purple-600)); margin-bottom: 0.75rem;">
+                                <svg class="icon" style="width: 20px; height: 20px;" viewBox="0 0 24 24">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <h4>Email</h4>
+                            <p>info@zgma.edu.in</p>
+                            <p>admissions@zgma.edu.in</p>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="feature-icon" style="background: linear-gradient(135deg, var(--green-500), var(--green-600)); margin-bottom: 0.75rem;">
+                                <svg class="icon" style="width: 20px; height: 20px;" viewBox="0 0 24 24">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <h4>Address</h4>
+                            <p>Satipur (Chatiborgaon), Dhaligaon</p>
+                            <p>near UCO Bank, Chirang (BTR), Assam</p>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="feature-icon" style="background: linear-gradient(135deg, var(--orange-500), var(--orange-600)); margin-bottom: 0.75rem;">
+                                <svg class="icon" style="width: 20px; height: 20px;" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                            </div>
+                            <h4>Office Hours</h4>
+                            <p>Mon - Sat: 9:00 AM - 5:00 PM</p>
+                            <p>Sunday: Closed</p>
+                        </div>
+                    </div>
+
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3568.123456789!2d90.5!3d26.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDMwJzAwLjAiTiA5MMKwMzAnMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+                            allowfullscreen
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="nav-logo" style="margin-bottom: 1rem;">
+                        <div class="nav-logo-icon">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                        </div>
+                        <div class="nav-logo-text">
+                            <h1 style="color: white;">ZGMA</h1>
+                            <p style="color: #dbeafe;">Excellence in Education</p>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.875rem; color: rgba(255,255,255,0.7); margin-bottom: 1rem;">Zubeen Garg Memorial Academy is committed to providing quality education and nurturing young minds from Nursery to Class XII.</p>
+                    <div class="social-links">
+                     
+                       
+                      
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#classes">Classes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Important</h4>
+                    <ul>
+                        <li><a href="#scholarship">Scholarship</a></li>
+                        
+                     
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p style="font-size: 0.875rem; margin-bottom: 0.5rem;"><strong>Address:</strong></p>
+                    <p style="font-size: 0.875rem; color: rgba(255,255,255,0.7);">Satipur (Chatiborgaon), Dhaligaon<br>near UCO Bank, Chirang (BTR)<br>Assam, India</p>
+                    <p style="font-size: 0.875rem; margin-top: 1rem;"><strong>Phone:</strong> +91 70028 85648</p>
+                    <p style="font-size: 0.875rem;"><strong>Email:</strong> info@zgma.edu.in</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zubeen Garg Memorial Academy. All rights reserved.</p>
+                <p style="margin-top: 0.5rem;">Made with <span style="color: var(--red-500);">❤</span> for Education</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTopBtn" onclick="scrollToTop()">
+        <svg class="icon" viewBox="0 0 24 24">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </button>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuIcon = document.getElementById('menuIcon');
+            mobileMenu.classList.toggle('active');
+        }
+
+        // Scroll to Top Button
+        window.addEventListener('scroll', function() {
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Form Submission
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            alert('Thank you for your interest! We will contact you soon.');
+            event.target.reset();
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animation on Scroll (Simple Intersection Observer)
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections and cards
+        document.addEventListener('DOMContentLoaded', function() {
+            const elementsToAnimate = document.querySelectorAll('section, .feature-card, .class-card, .scholarship-card, .gallery-item');
+            elementsToAnimate.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
